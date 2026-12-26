@@ -2,8 +2,8 @@
 
 **Full-stack chess game analyzer powered by Stockfish only — no LLM, no external AI APIs.**
 
-<!-- Replace YOUR_USERNAME in the CI badge URL below with your GitHub username (and repo name if different) after pushing. -->
-[![CI](https://github.com/YOUR_USERNAME/Stockfish-Chess-Analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/Stockfish-Chess-Analyzer/actions/workflows/ci.yml)
+
+[![CI](https://github.com/Rafa-Satria/Stockfish-Chess-Analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Rafa-Satria/Stockfish-Chess-Analyzer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Node 20+](https://img.shields.io/badge/Node-20%2B-green?logo=node.js&logoColor=white)](https://nodejs.org/)
