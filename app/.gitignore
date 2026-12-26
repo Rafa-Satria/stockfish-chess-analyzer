@@ -1,0 +1,38 @@
+# Secrets / local environment files (never commit .env)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Stockfish binaries / local IDE settings
+stockfish-windows-x86-64-universal.exe
+**/stockfish-windows-x86-64-universal.exe
+stockfish-windows-x86-64-universal/
+.vscode/
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Test/browser artifacts
+coverage/
+test-results/
+playwright-report/
+screenshots/

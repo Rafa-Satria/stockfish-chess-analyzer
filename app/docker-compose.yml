@@ -1,0 +1,11 @@
+services:
+  analyzer:
+    build: .
+    container_name: stockfish-analyzer
+    ports:
+      - "8000:8000"
+    environment:
+      STOCKFISH_THREADS: ${STOCKFISH_THREADS:-2}
+      STOCKFISH_HASH: ${STOCKFISH_HASH:-256}
+      CHESSCOM_USER_AGENT: ${CHESSCOM_USER_AGENT:-ChessAnalyzer/1.0 (your@email.com)}
+    restart: unless-stopped
